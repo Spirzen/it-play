@@ -117,7 +117,7 @@ function UiNavigationElementsDemoInner() {
             </div>
 
             <footer className={ui.footerMock}>
-              <span>© IT Universe</span>
+              <span>© Spirzen</span>
               <a href="#privacy">Конфиденциальность</a>
               <a href="#map">Карта сайта</a>
               <a href="#contact">Контакты</a>

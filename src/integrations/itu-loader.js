@@ -17,7 +17,7 @@ const BOOK_PAGE = `<svg class="itu-loader__book-page" xmlns="http://www.w3.org/2
  * @param {{ label?: string, title?: string, compact?: boolean }} [options]
  */
 export function loaderMarkup(options = {}) {
-  const title = options.title ?? 'Вселенная IT';
+  const title = options.title ?? 'Spirzen';
   const label = options.label ?? 'Загрузка…';
   const labelHtml = options.compact
     ? `<p class="itu-loader__label">${escapeHtml(label)}</p>`

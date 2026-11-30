@@ -40,7 +40,7 @@ function MicrosoftLearnExplorerPlayInner() {
     <DemoShell className={styles.root}>
       <DemoCard
         title="Навигатор Microsoft Learn"
-        subtitle="Курируемые схемы и модули с привязкой к разделам Вселенной IT"
+        subtitle="Курируемые схемы и модули с привязкой к разделам Spirzen"
       >
         <input
           type="search"

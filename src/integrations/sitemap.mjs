@@ -1,7 +1,7 @@
 import sitemap from '@astrojs/sitemap';
 
 /**
- * Sitemap для порталов IT Universe.
+ * Sitemap для порталов Spirzen.
  * @param {{ excludeRoot?: boolean }} [options]
  * excludeRoot: true — не включать `/` (redirect-stub на intro)
  */

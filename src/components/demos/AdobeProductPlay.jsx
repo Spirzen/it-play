@@ -495,7 +495,7 @@ function AnimateDemo({meta}) {
 }
 
 function DreamweaverDemo({meta}) {
-  const [html, setHtml] = useState('<h1>IT Universe</h1>\n<p>Привет, мир!</p>');
+  const [html, setHtml] = useState('<h1>Spirzen</h1>\n<p>Привет, мир!</p>');
 
   return (
     <>

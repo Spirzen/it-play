@@ -111,3 +111,23 @@ html.dark {
   border-color: var(--itu-accent);
   transform: scale(1.04);
 }
+
+.ecosystem-nav__universe {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--itu-border);
+  border-radius: 999px;
+  color: var(--itu-accent);
+  background: var(--itu-accent-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ecosystem-nav__universe:hover {
+  border-color: var(--itu-accent);
+}

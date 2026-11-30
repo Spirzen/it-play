@@ -29,7 +29,7 @@ function FigmaPrototypeStudioInner() {
   const [tool, setTool] = useState('select');
   const [elements, setElements] = useState([
     {id: 'f1', type: 'frame', label: 'Главная', x: 24, y: 24, w: 360, h: 225},
-    {id: 't1', type: 'text', label: 'IT Universe', x: 48, y: 48, w: 160, h: 32},
+    {id: 't1', type: 'text', label: 'Spirzen', x: 48, y: 48, w: 160, h: 32},
     {id: 'b1', type: 'button', label: 'Связаться', x: 48, y: 120, w: 120, h: 36},
   ]);
   const [selected, setSelected] = useState('f1');

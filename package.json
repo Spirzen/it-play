@@ -1,7 +1,7 @@
 {
     "name":  "it-play",
     "version":  "0.1.0",
-    "description":  "Интерактивные демо и визуализации для энциклопедии Вселенная IT (play.spirzen.ru)",
+    "description":  "Интерактивные демо и визуализации для энциклопедии Spirzen (play.spirzen.ru)",
     "license":  "MIT",
     "type":  "module",
     "author":  "Тагиров Тимур Владиславович",

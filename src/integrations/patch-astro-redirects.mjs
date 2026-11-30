@@ -32,13 +32,13 @@ function buildRedirectPage({toUrl, searchAnchorForwarding}) {
     <meta http-equiv="refresh" content="0; url=${toUrl}">
     <link rel="canonical" href="${toUrl}" />
     <meta name="robots" content="noindex" />
-    <title>Вселенная IT</title>
+    <title>Spirzen</title>
     <style>${loaderCss}
 body { margin: 0; }</style>
   </head>
   <body>
     <div class="itu-loader-host itu-loader-host--page">
-      ${loaderMarkup({title: 'Вселенная IT', label: 'Переход на обновлённый раздел…'})}
+      ${loaderMarkup({title: 'Spirzen', label: 'Переход на обновлённый раздел…'})}
     </div>
     <script>
       window.location.replace(${jsTarget});

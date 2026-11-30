@@ -9,7 +9,7 @@ import styles from '@/components/demos/MediaPlayerSimulator.module.css';
 
 const PLAYLIST = [
   {id: 1, title: 'Intro Theme', artist: 'Demo Audio', duration: 42},
-  {id: 2, title: 'Tutorial Walkthrough', artist: 'IT Universe', duration: 58},
+  {id: 2, title: 'Tutorial Walkthrough', artist: 'Spirzen', duration: 58},
   {id: 3, title: 'Ambient Loop', artist: 'Royalty Free', duration: 36},
 ];
 

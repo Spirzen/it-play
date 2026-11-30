@@ -6,7 +6,7 @@ import styles from '@/components/demos/WebBrowserSimulator.module.css';
 
 const PAGES = {
   home: {
-    title: 'Вселенная IT',
+    title: 'Spirzen',
     url: 'https://spirzen.ru/',
     body: (
       <>

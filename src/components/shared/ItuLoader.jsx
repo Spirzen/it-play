@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function ItuLoader({
   label = 'Загрузка…',
-  title = 'Вселенная IT',
+  title = 'Spirzen',
   compact = false,
   variant,
   className = '',
